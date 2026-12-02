@@ -1,114 +1,116 @@
-#  Coffee Shop Sales Dashboard
+#  ☕ Coffee Shop Sales Dashboard | Excel
 
 An interactive Excel dashboard developed to analyze coffee shop sales data and provide actionable business insights. This project transforms raw transactional data into meaningful visualizations, helping businesses monitor performance, identify trends, and support data-driven decision-making.
 
-##  Project Overview
+##  📌 Project Overview
 
-This dashboard analyzes sales performance across different time periods, store locations, product categories, and customer purchasing patterns. It allows users to filter data dynamically and quickly identify key business insights.
+This dashboard analyzes sales performance across different time periods, store locations, product categories, and customer purchasing patterns. It allows users to filter data dynamically and identify key business insights through interactive visualizations.
 
-##  Business Objectives
+## 📂 Dataset Information
 
-- Analyze overall sales performance.
-- Identify monthly sales trends.
-- Understand customer purchasing behavior.
-- Compare store performance.
-- Evaluate product and category performance.
-- Support business decision-making using interactive visualizations.
+Dataset: Coffee Shop Sales
+Source: Maven Analytics – Coffee Shop Sales
+Analysis Period: January 1 – June 30, 2023
+Total Records: 149,116 transactions
+Store Locations: Astoria, Hell's Kitchen, Lower Manhattan
 
-##  Tools Used
+🎯 Business Objectives
 
-- Microsoft Excel
-- Power Query
-- Power Pivot
-- PivotTables
-- PivotCharts
-- DAX (Data Analysis Expressions)
-- Slicers
-- Conditional Formatting
+Analyze overall sales performance.
+Identify monthly sales trends.
+Understand customer purchasing behavior.
+Compare store performance.
+Evaluate product and category performance.
+Support business decision-making using interactive visualizations.
 
-##  Key Performance Indicators (KPIs)
+## 🛠️ Tools & Technologies
 
-- Total Sales
-- Total Orders
-- Total Quantity Sold
-- Average Bill Value  (ABV)
-- Average Selling Price (ASP)
+Microsoft Excel
+Power Query
+Power Pivot
+PivotTables
+PivotCharts
+DAX (Data Analysis Expressions)
+Slicers
+Conditional Formatting
 
-##  Business Questions Answered
+## 📊 Key Performance Indicators (KPIs)
 
-- How do sales vary across different months?
-- Which day of the week receives the highest number of customer orders?
-- During which hours does the coffee shop experience the highest sales?
-- Which store location generates the highest sales?
-- Which products are the top and bottom performers by sales?
-- Which beverage size contributes the most sales?
-- How do weekday and weekend sales compare?
-- Which product category generates the highest revenue?
+Total Sales: $698,812.33
+Total Orders: 149,116
+Total Quantity Sold: 214,470
+Average Bill Value (ABV): $4.69
+Average Selling Price (ASP): $3.26
 
-##  Dashboard Features
+##❓ Business Questions Answered
 
-- Interactive dashboard with dynamic slicers
-- Sales trend analysis
-- Store performance comparison
-- Product category analysis
-- Top & Bottom product analysis
-- Hourly sales analysis
-- Weekday vs Weekend comparison
-- Beverage size analysis
-- KPI summary cards
+How do sales vary across different months?
+Which day of the week receives the highest number of customer orders?
+During which hours does the coffee shop experience the highest sales?
+Which store location generates the highest sales?
+Which products are the top and bottom performers by sales?
+How are sales distributed across product size categories?
+How do weekday and weekend sales compare?
+Which product category generates the highest revenue?
 
-##  Analysis Report
+## 📈 Dashboard Features
 
-This project also includes a detailed **Analysis_Report.pdf**, which explains the business findings, insights, and recommendations derived from the dashboard.
+Interactive dashboard with dynamic slicers.
+Monthly sales trend analysis.
+Store performance comparison.
+Product category analysis.
+Top and bottom product analysis.
+Hourly sales analysis.
+Weekday vs. weekend comparison.
+Product size category analysis.
+KPI summary cards.
 
+## 💡 Key Insights
 
-## Files Included
+Monthly Sales: Sales generally increased from January to June, with June recording the highest sales of approximately $166K.
+Orders by Day: Friday recorded the highest number of orders (21,701), while Saturday had the lowest order volume.
+Peak Sales Hour: Sales peaked at 10:00 AM, generating approximately $88.7K in revenue.
+Store Performance: Hell's Kitchen generated the highest sales ($236.5K), followed by Astoria ($232.2K) and Lower Manhattan ($230.1K).
+Product Categories: Coffee generated the highest sales ($269.9K), followed by Tea ($196.4K). Together, they contributed approximately two-thirds of total sales.
+Top Products: Ethiopia was the highest-selling product ($42.3K), followed by Sustainably Grown Organic ($39.1K).
+Bottom Products: Guatemalan Sustainably Grown recorded the lowest sales ($1.3K).
+Size Categories: Large products generated the highest sales ($238.0K), followed by Not Defined ($214.7K) and Regular ($199.8K).
+Weekday vs. Weekend: Weekdays accounted for 72% of total sales and weekends 28%. However, average daily sales were relatively similar across both periods.
 
-```text
+##🚀 Business Recommendations
+
+Optimize staffing and inventory during peak morning hours, particularly around 10:00 AM.
+Maintain sufficient stock of Coffee, Tea, and top-selling products.
+Identify successful operational practices at Hell's Kitchen that could be applied to other store locations.
+Review low-performing products and explore promotions or product improvements.
+Test weekend promotions or loyalty campaigns and evaluate their impact before wider implementation.
+
+## 📑 Analysis Report
+
+This project also includes a detailed Analysis_Report.pdf, which presents the business findings, insights, and recommendations derived from the Excel dashboard.
+
+## 📁 Files Included
 
 Coffee-Shop-Sales-Dashboard/
-
 │
-
 ├── README.md
-
 ├── 01_Coffee Shop Sales Excel Project.xlsx
-
 ├── 02_Analysis_Report.pdf
-
 ├── 03_Dashboard.png
-
 └── 04_Coffee Shop Sales(RAW DATA).xlsx
-
-```
 
 ## 📷 Dashboard Preview
 
 ![Coffee Shop Sales Dashboard](03_Dashboard.png)
 
-##  Key Insights
+## 🙌 Project Credits
 
-- Sales showed a steady upward trend, with June recording the highest revenue.
-- Fridays generated the highest number of customer orders.
-- Peak sales occurred during the morning hours.
-- Hell's Kitchen was the top-performing store.
-- Coffee was the highest revenue-generating product category.
-- Large-sized beverages contributed the most sales.
-- Weekday sales significantly exceeded weekend sales.
+Dataset Source: Maven Analytics – Coffee Shop Sales.
 
-##  Author
+Tutorial Guidance: WsCube Tech – YouTube tutorial.
 
-**Kashish Baghel**
+## 👩‍💻 Author
 
-Aspiring Data Analyst
+Kashish Baghel
 
-##  Skills Demonstrated
-
-- Data Cleaning
-- Data Transformation
-- Data Modeling
-- Dashboard Design
-- Business Analysis
-- KPI Development
-- Data Visualization
-- Interactive Reporting
+Data Analyst | Open to Internships & Apprenticeships
