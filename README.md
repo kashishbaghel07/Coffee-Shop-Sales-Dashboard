@@ -1,8 +1,8 @@
-#  ☕ Coffee Shop Sales Dashboard | Excel
+## ☕ Coffee Shop Sales Dashboard | Excel
 
 An interactive Excel dashboard developed to analyze coffee shop sales data and provide actionable business insights. This project transforms raw transactional data into meaningful visualizations, helping businesses monitor performance, identify trends, and support data-driven decision-making.
 
-##  📌 Project Overview
+## 📌 Project Overview
 
 This dashboard analyzes sales performance across different time periods, store locations, product categories, and customer purchasing patterns. It allows users to filter data dynamically and identify key business insights through interactive visualizations.
 
@@ -14,7 +14,7 @@ Analysis Period: January 1 – June 30, 2023
 Total Records: 149,116 transactions
 Store Locations: Astoria, Hell's Kitchen, Lower Manhattan
 
-🎯 Business Objectives
+## 🎯 Business Objectives
 
 Analyze overall sales performance.
 Identify monthly sales trends.
@@ -42,7 +42,7 @@ Total Quantity Sold: 214,470
 Average Bill Value (ABV): $4.69
 Average Selling Price (ASP): $3.26
 
-##❓ Business Questions Answered
+## ❓ Business Questions Answered
 
 How do sales vary across different months?
 Which day of the week receives the highest number of customer orders?
@@ -77,7 +77,7 @@ Bottom Products: Guatemalan Sustainably Grown recorded the lowest sales ($1.3K).
 Size Categories: Large products generated the highest sales ($238.0K), followed by Not Defined ($214.7K) and Regular ($199.8K).
 Weekday vs. Weekend: Weekdays accounted for 72% of total sales and weekends 28%. However, average daily sales were relatively similar across both periods.
 
-##🚀 Business Recommendations
+## 🚀 Business Recommendations
 
 Optimize staffing and inventory during peak morning hours, particularly around 10:00 AM.
 Maintain sufficient stock of Coffee, Tea, and top-selling products.
